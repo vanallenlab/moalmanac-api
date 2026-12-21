@@ -527,7 +527,7 @@ class Documents(Base):
     )
     company = sqlalchemy.Column(
         sqlalchemy.String,
-        nullable=False,
+        nullable=True,
     )
     drug_name_brand = sqlalchemy.Column(
         sqlalchemy.String,
@@ -725,6 +725,10 @@ class Indications(Base):
     )
     raw_therapeutics = sqlalchemy.Column(
         sqlalchemy.String,
+        nullable=False,
+    )
+    requires_biomarker = sqlalchemy.Column(
+        sqlalchemy.Boolean,
         nullable=False,
     )
     # HSE indications only; null for every other organization
