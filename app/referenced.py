@@ -345,6 +345,7 @@ TABLES: dict[str, TableSpec] = {
             "raw_biomarkers",
             "raw_cancer_types",
             "raw_therapeutics",
+            "requires_biomarker",
             "superseded_by",
             "reimbursement_scheme",
             "reimbursement_comment",
